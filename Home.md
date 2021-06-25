@@ -15,5 +15,5 @@ You can now pick a few missions that you want to do
 Finish the tasks and right click to claim the reward!
 
 Missions are refreshed every hour or so with a bit of variation. 
-Every time you accept a mission, you lose a bit of [https://github.com/RobertSkalko/Divine-Missions/wiki/Reputation](reputation) with the aspect, but finishing the mission rewards you double more than you lost.
+Every time you accept a mission, you lose a bit of [**reputation**](https://github.com/RobertSkalko/Divine-Missions/wiki/Reputation) with the [**aspect**](https://github.com/RobertSkalko/Divine-Missions/wiki/Aspects-(Deities)), but finishing the mission rewards you double more than you lost.
 
